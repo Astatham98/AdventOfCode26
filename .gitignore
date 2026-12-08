@@ -8,6 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-day1-data.txt
 */output
 .vscode/
+*.txt
